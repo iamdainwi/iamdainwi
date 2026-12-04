@@ -1,107 +1,105 @@
-# 👋 Hey, I'm **Dainwi Kumar**
+<div align="center">
 
-🚀 **Full-Stack Developer** • 🧩 **AI Engineering** • ⚡ **Real-Time Systems**  
-🎓 CSE Undergrad at **Galgotias University** (2023–2027)  
-🌱 Building local-first AI systems, RAG pipelines, and production-ready full-stack applications.
+# Hi 👋, I'm Dainwi Kumar
+### Full-Stack Developer • Building Scalable Web Apps & AI Systems
 
----
-
-## 🌐 Connect with Me
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?logo=vercel&logoColor=white)](https://dainwi.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/dainwi-choudhary-80612a325)
-[![Twitter](https://img.shields.io/badge/X(Twitter)-000000.svg?logo=x&logoColor=white)](https://x.com/danwichoudhary)
-[![Dev.to](https://img.shields.io/badge/Dev.to-000000?logo=dev.to&logoColor=white)](https://dev.to/dainwi)
-
----
-
-## 💼 Experience
-
-### 🔹 Frontend Developer Intern — **CODTECH IT Solutions**
-**Jul 2025 – Aug 2025 · Remote**
-- Built reusable, accessible UI components used across multiple production features
-- Integrated REST APIs and optimised component rendering performance
-
-**Tech:** React, JavaScript, CSS
-
-### 🔹 Full Stack Developer — **TripleHash**
-**Jan 2024 – Jun 2024 · Full-time · On-site**  
-Built a **multi-tenant SaaS CRM** for wedding photography businesses.
-- Implemented **salary automation**, shoot-based tasking, and resource scheduling
-- Designed **RBAC authentication**, billing workflows & responsive admin dashboards
-- Improved workflow efficiency by **40%**
-
-**Tech:** PHP, MySQL, Bootstrap, Ajax, jQuery
-
----
-
-## 🚀 Featured Projects
-
-### 🔹 [**CodeMind – AI Code Knowledge Base**](https://github.com/iamdainwi/codemind)
-Query your entire codebase in plain English. Get answers with exact file citations — zero hallucinations.
-- Built **4 features from scratch**: semantic search, RAG chat (SSE), file recommendations, agentic Q&A pipeline
-- Line-based chunking algorithm with overlap → **60% better retrieval relevance**
-- **Millisecond-latency** vector search on 1B+ vectors via Endee — fully local, zero API cost
-
-**Tech:** Python, FastAPI, Next.js 15, Endee Vector DB, Ollama, sentence-transformers
-
----
-
-### 🔹 [**InterviewAI – AI Interview Prep Platform**](https://github.com/iamdainwi)
-Full-stack AI interview prep with real-time voice mock interviews and LLM-generated feedback.
-- Hybrid DB layer: **Cloudflare D1** (SQLite at edge) via custom sqlite-proxy REST API + Drizzle ORM
-- Integrated **Razorpay & Stripe** for tiered subscription billing
-
-**Tech:** Next.js 15, Cloudflare D1, Drizzle ORM, Firebase Auth, Ollama, Razorpay
-
----
-
-### 🔹 [**Research Agent – Multi-Agent Research Engine**](https://github.com/iamdainwi/research-agent-project) · [Live ↗](https://research-agent-project-jvx5.vercel.app)
-Transforms any query into a citation-backed research report via a multi-agent pipeline.
-- Query Expansion → Web Search → Content Scraping → LLM Ranking → Synthesis
-- Concurrent page fetching via **HTTPX (HTTP/2)** with MD5 deduplication across 15–30 sources
-- **Real-time SSE streaming** across full stack with a Perplexity-inspired UI
-
-**Tech:** Python, FastAPI, Next.js 16, Ollama, HTTPX, DuckDuckGo API
-
----
-
-👉 See everything on my **[Portfolio →](https://dainwi.vercel.app)**
-
----
-
-## 💻 Tech Stack
-
-**Languages**  
-C • C++ • JavaScript • TypeScript • Python • Dart
-
-**Backend**  
-Node.js • Express.js • FastAPI • Flask • PHP • MongoDB • PostgreSQL • MySQL
-
-**Frontend**  
-React • Next.js • Flutter • Tailwind CSS • shadcn/ui
-
-**AI / ML**  
-Ollama • Endee • sentence-transformers • LangChain • ChromaDB • Gemini API • OpenAI API
-
-**Tools & DevOps**  
-Git • GitHub • Docker • Postman • Drizzle ORM • Prisma • Supabase • Vercel • AWS (Basics)
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=iamdainwi&theme=github_dark&show_icons=true" height="150"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=iamdainwi&theme=github-dark-blue" height="150"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamdainwi&layout=compact&theme=github_dark&langs_count=6" height="150"/>
+<p>
+  <img src="https://komarev.com/ghpvc/?username=iamdainwi&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/iamdainwi?label=Followers&style=for-the-badge&color=0e75b6&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/iamdainwi&query=$.public_repos&label=Public%20Repos&style=for-the-badge&color=0e75b6&logo=github" alt="Total Repos" />
 </p>
 
+<p>
+  <a href="https://dainwi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://dainwi.vercel.app/blog"><img src="https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blog" /></a>
+  <a href="https://dainwi.vercel.app/dainwi.pdf"><img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
+  <a href="mailto:danwichoudhary@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+</div>
+
 ---
 
-## ✍️ Quote I Believe In
+### 👨‍💻 About Me
 
-> "Programs must be written for people to read, and only incidentally for machines to execute."  
-> — *Harold Abelson*
+- 🔭 Currently working on **[OpsFlow](https://github.com/iamdainwi/opsflow)**
+- 🌱 Currently learning **NestJS** and diving deeper into **AI Agent Architectures**
+- 💬 Ask me about **Full-Stack Development, System Design, and AI Integrations**
+- 📝 I write technical articles on **[dainwi.vercel.app/blog](https://dainwi.vercel.app/blog)**
+- ⚡ Fun fact: **I'm endlessly curious about technology, AI, and how things work behind the scenes.**
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[OpsFlow](https://github.com/iamdainwi/opsflow)** | Workflow and operations management platform built for speed and scalability. | `TypeScript` `Next.js` `NestJS` `PostgreSQL` |
+| **[Lyra](https://github.com/iamdainwi/lyra)** | AI-driven multi-agent research assistant with concurrent extraction, semantic deduplication, and streaming responses. | `Python` `LangGraph` `LLMs` `FastAPI` |
+| **[Atlas](https://github.com/iamdainwi/atlas)** | Document library and code intelligence engine delivering source-cited LLM answers via vector search. | `FastAPI` `ChromaDB` `Python` `RAG` |
+
+---
+
+### 🛠️ Tech Stack
+
+<div align="center">
+
+**Languages & Frontend**  
+[![Frontend](https://skillicons.dev/icons?i=ts,js,py,react,nextjs,tailwind,bash)](https://skillicons.dev)
+
+**Backend & Databases**  
+[![Backend](https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql,postgres,mongodb,mysql,sqlite,redis)](https://skillicons.dev)
+
+**Cloud, DevOps & AI Tools**  
+[![DevOps & AI](https://skillicons.dev/icons?i=aws,gcp,docker,kubernetes,nginx,linux,git,jest,postman,pytorch)](https://skillicons.dev)
+
+</div>
+
+---
+
+### 📊 GitHub Analytics
+
+<div align="center">
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iamdainwi&theme=tokyonight" alt="GitHub Stats" />
+  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iamdainwi&theme=tokyonight" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=iamdainwi&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+---
+
+### 📈 Contribution Activity
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=iamdainwi&theme=tokyonight" alt="Contribution Graph" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://ghchart.rshah.org/7aa2f7/iamdainwi" alt="GitHub Contribution Chart" />
+</div>
+
+---
+
+### 🏆 GitHub Trophies
+
+<div align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=iamdainwi&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
+  </a>
+</div>
+
+---
+
+### 🌐 Connect With Me
+
+<div align="center">
+  <a href="https://linkedin.com/in/dainwi-choudhary"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/danwichoudhary"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
+  <a href="https://dev.to/dainwi"><img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="Dev.to" /></a>
+  <a href="https://medium.com/@iamdainwichoudhary"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://instagram.com/iamdainwichoudhary"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</div>
