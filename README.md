@@ -1,76 +1,64 @@
-<div align="center">
+# Dainwi Kumar — Backend & AI Engineer
 
-# Hi 👋, I'm Dainwi Kumar
-### Backend Engineer • Building RAG Systems and LLM-Powered APIs
+I build backend systems and AI-powered developer tools with **Python** and **TypeScript**: REST APIs, secure approval workflows, transactional data, and retrieval-augmented generation (RAG) that is measured, not guessed.
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=iamdainwi&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/iamdainwi?label=Followers&style=for-the-badge&color=0e75b6&logo=github" alt="Followers" />
-</p>
+Final-year B.Tech Computer Science student at Galgotias University, graduating in 2027. Looking for **backend or AI engineering roles**.
 
-<p>
-  <a href="https://dainwi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://dainwi.vercel.app/blog"><img src="https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blog" /></a>
-  <a href="https://dainwi.vercel.app/dainwi.pdf"><img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
-  <a href="mailto:danwichoudhary@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-</div>
+[Portfolio](https://dainwi.vercel.app) · [Resume](https://dainwi.vercel.app/dainwi.pdf) · [LinkedIn](https://linkedin.com/in/dainwi-choudhary) · [Email](mailto:iamdainwichoudhary@gmail.com)
 
 ---
 
-### 👨‍💻 About Me
+## What I work on
 
-- 🎓 Final-year B.Tech Computer Science student at Galgotias University (graduating 2027)
-- 🔭 Building **[CodeMind](https://github.com/iamdainwi/codemind)**, an AST-aware RAG platform for code question answering, and **[OpsFlow](https://github.com/iamdainwi/opsflow)**
-- 📄 Co-author of a research paper on CodeMind, submitted to ICACCP 2027 (under review)
-- 🌱 Learning NestJS and AI agent architectures
-- 💬 Ask me about **backend development with FastAPI, RAG and LLM evaluation, and system design**
-- 📝 I write technical articles at **[dainwi.vercel.app/blog](https://dainwi.vercel.app/blog)**
+- **Backend engineering:** API design, authentication and role-based access control, database transactions, concurrency-safe updates, caching and rate limiting.
+- **AI engineering:** RAG pipelines, syntax-aware code indexing, vector search, and evaluating retrieval quality with proper metrics and significance tests.
+- **Reliability:** automated tests, CI, Docker, and load testing before claiming performance.
 
 ---
 
-### 🚀 Featured Projects
+## Featured projects
 
-| Project | What it does | Tech Stack |
-| :--- | :--- | :--- |
-| **[CodeMind](https://github.com/iamdainwi/codemind)** | Locally deployed RAG platform that answers questions about a codebase. Compares AST-aware chunking (tree-sitter) with fixed-size windows: no definitions were split, against 26.9% for fixed windows, and Precision@10 rose from 0.13 to 0.21 on a 15-query benchmark. The gain was mainly on a small synthetic repository, and the real repository showed no clear advantage. | `Python` `FastAPI` `ChromaDB` `Ollama` `tree-sitter` `MongoDB` `Docker` |
-| **[Lyra](https://github.com/iamdainwi/lyra)** | Multi-agent AI research assistant with concurrent extraction, semantic deduplication, and streaming responses. | `Python` `LangGraph` `FastAPI` `Supabase` `Next.js` |
-| **[Atlas](https://github.com/iamdainwi/atlas)** | Document library and code intelligence engine that answers with source citations using vector search. | `Python` `FastAPI` `ChromaDB` `RAG` |
-| **[OpsFlow](https://github.com/iamdainwi/opsflow)** | Internal IT and operations ticket and approval platform with Admin, Manager, and Employee roles. | `TypeScript` `Next.js` `NestJS` `PostgreSQL` |
+### [CodeMind](https://github.com/iamdainwi/codemind) — RAG for code question answering
+`Python` `FastAPI` `Tree-sitter` `ChromaDB` `Ollama` `MongoDB` `Docker`
 
----
+Ask questions about a codebase and get streamed answers grounded in the relevant source code.
 
-### 🛠️ Tech Stack
+- Syntax-aware chunking with Tree-sitter keeps functions and classes intact: **0 of 108** definitions split, against **26.9%** with fixed-size chunks.
+- Evaluated on a 15-query benchmark: **Precision@10 rose from 0.13 to 0.21** (p = 0.018) over a fixed-size baseline. The gain came mainly from a small synthetic repository; on the real codebase the two approaches performed similarly. Details are in the repository.
+- Research paper based on this work submitted to ICACCP 2027 (under review).
 
-**Languages:** Python · TypeScript · JavaScript · SQL
-**AI / LLM:** RAG · LangChain · LangGraph · ChromaDB · Ollama · tree-sitter
-**Backend & Databases:** FastAPI · NestJS · REST APIs · PostgreSQL · MongoDB · Supabase
-**Frontend:** React · Next.js · Tailwind CSS
-**Tools:** Docker · Nginx · Git
+### [OpsFlow](https://github.com/iamdainwi/opsflow) — service-request and approval platform
+`TypeScript` `NestJS` `Next.js` `MySQL` `Drizzle ORM` `Redis` `Docker`
 
-<div align="center">
+Employees raise requests, managers approve them, and every change leaves an auditable trail.
 
-[![Stack](https://skillicons.dev/icons?i=py,ts,js,fastapi,nestjs,postgres,mongodb,react,nextjs,tailwind,docker,nginx,git)](https://skillicons.dev)
-
-</div>
+- JWT authentication with role-based access control and request-level authorization; nobody can approve their own request.
+- Concurrency-safe ticket state machine: conflicting updates are rejected instead of silently overwriting each other.
+- Each ticket change and its audit record are committed in the same database transaction.
+- Redis caching and sliding-window rate limiting; a local load test with 10,001 tickets measured **p99 latency below 50 ms** (developer-machine benchmark).
 
 ---
 
-### 📊 GitHub Stats
+## Skills
 
-<div align="center">
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=iamdainwi&theme=tokyonight" alt="GitHub Stats" />
-  <img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=iamdainwi&theme=tokyonight" alt="Top Languages" />
-</div>
+| Area | Tools |
+| :--- | :--- |
+| Languages | Python, TypeScript, SQL |
+| Backend | FastAPI, NestJS, REST APIs, JWT, role-based access control |
+| Databases | MySQL, PostgreSQL, MongoDB, Redis |
+| AI engineering | RAG, ChromaDB, Ollama, Tree-sitter, retrieval evaluation |
+| Tools & testing | Docker, Git, GitHub Actions, pytest, Vitest |
+| Frontend | React, Next.js |
 
 ---
 
-### 🌐 Connect With Me
+## Currently
 
-<div align="center">
-  <a href="https://linkedin.com/in/dainwi-choudhary"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://twitter.com/danwichoudhary"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
-  <a href="https://dev.to/dainwi"><img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" alt="Dev.to" /></a>
-  <a href="https://medium.com/@iamdainwichoudhary"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
-</div>
+- Building an agentic AI system that audits approval records against written policies, with deterministic checks, cited findings and a labelled evaluation set.
+- Learning AI agent architectures with LangGraph.
+
+---
+
+## Contact
+
+The fastest way to reach me is [email](mailto:iamdainwichoudhary@gmail.com) or [LinkedIn](https://linkedin.com/in/dainwi-choudhary).
