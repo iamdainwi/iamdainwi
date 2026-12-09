@@ -4,7 +4,7 @@ I build backend systems and AI-powered developer tools with **Python** and **Typ
 
 Final-year B.Tech Computer Science student at Galgotias University, graduating in 2027. Looking for **backend or AI engineering roles**.
 
-[Portfolio](https://dainwi.vercel.app) · [Resume](https://dainwi.vercel.app/dainwi.pdf) · [LinkedIn](https://linkedin.com/in/dainwi-choudhary) · [Email](mailto:iamdainwichoudhary@gmail.com)
+[Portfolio](https://dainwi.vercel.app) · [Resume](https://dainwi.vercel.app/dainwi.pdf) · [LinkedIn](https://linkedin.com/in/dainwi-kumar) · [Email](mailto:iamdainwichoudhary@gmail.com)
 
 ---
 
@@ -61,4 +61,4 @@ Employees raise requests, managers approve them, and every change leaves an audi
 
 ## Contact
 
-The fastest way to reach me is [email](mailto:iamdainwichoudhary@gmail.com) or [LinkedIn](https://linkedin.com/in/dainwi-choudhary).
+The fastest way to reach me is [email](mailto:iamdainwichoudhary@gmail.com) or [LinkedIn](https://linkedin.com/in/dainwi-kumar).
